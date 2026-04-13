@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F7C5D5</color>
+    <color name="black">#FF000000</color>
+    <color name="card_bg">#FFF7F9</color>
+    <color name="dark_text">#5C1F2E</color>
+    <color name="error_red">#E53935</color>
+    <color name="hint_text">#7D3A4A</color>
+    <color name="light_gray">#FDF0F4</color>
+    <color name="medium_gray">#FFFFFF</color>
+    <color name="primary">#E8A0B4</color>
+    <color name="primary_dark">#D4788F</color>
+    <color name="purple_200">#F7C5D5</color>
+    <color name="purple_500">#E8A0B4</color>
+    <color name="purple_700">#D4788F</color>
+    <color name="success_green">#66BB6A</color>
+    <color name="tab_selected">#FFFFFF</color>
+    <color name="tab_unselected">#FFFFFF</color>
+    <color name="teal_200">#F2AABB</color>
+    <color name="teal_700">#B07080</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">ConvertidorPro</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="convert_button">Convertir</string>
+    <string name="converter_subtitle">Selecciona una pestaña para convertir</string>
+    <string name="enter_value">Ingresa un valor</string>
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_invalid_number">Ingresa un número válido</string>
+    <string name="error_passwords_mismatch">Las contraseñas no coinciden</string>
+    <string name="error_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="hint_confirm_password">Confirmar contraseña</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_name">Nombre completo</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="register_subtitle">Únete para comenzar a convertir</string>
+    <string name="register_title">Crear Cuenta</string>
+    <string name="result_label">Resultado</string>
+    <string name="swap_button">⇅ Intercambiar</string>
+    <string name="tab_length">Longitud</string>
+    <string name="tab_mass">Masa</string>
+    <string name="tab_weight">Peso / Fuerza</string>
+    <string name="welcome_prefix">¡Bienvenido, </string>
+    <style name="AccentButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="InputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/primary</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+    <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="TabTextAppearance" parent="TextAppearance.MaterialComponents.Button">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="textAllCaps">true</item>
+    </style>
+    <style name="Theme.UnitConverter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/light_gray</item>
+    </style>
+</resources>

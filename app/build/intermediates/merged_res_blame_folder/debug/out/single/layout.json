@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-mergeDebugResources-36:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.example.unitconverter.app-mergeDebugResources-36:/layout/activity_register.xml",
+        "source": "com.example.unitconverter.app-main-39:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-mergeDebugResources-36:\\layout\\fragment_converter.xml",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\layout\\fragment_converter.xml"
+    }
+]

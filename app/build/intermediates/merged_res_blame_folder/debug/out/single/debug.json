@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.example.unitconverter.app-merged_res-37:/layout_activity_register.xml.flat",
+        "source": "com.example.unitconverter.app-main-39:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\layout_fragment_converter.xml.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\layout\\fragment_converter.xml"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\drawable_circle_accent.xml.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\drawable\\circle_accent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-merged_res-37:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\Viviney\\.gradle\\daemon\\8.2\\com.example.unitconverter.app-main-39:\\layout\\activity_register.xml"
+    }
+]

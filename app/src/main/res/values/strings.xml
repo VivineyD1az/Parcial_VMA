@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ConvertidorPro</string>
+    <string name="register_title">Crear Cuenta</string>
+    <string name="register_subtitle">Únete para comenzar a convertir</string>
+    <string name="hint_name">Nombre completo</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_confirm_password">Confirmar contraseña</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="tab_length">Longitud</string>
+    <string name="tab_mass">Masa</string>
+    <string name="tab_weight">Peso / Fuerza</string>
+    <string name="convert_button">Convertir</string>
+    <string name="swap_button">⇅ Intercambiar</string>
+    <string name="result_label">Resultado</string>
+    <string name="enter_value">Ingresa un valor</string>
+    <string name="welcome_prefix">¡Bienvenido, </string>
+    <string name="converter_subtitle">Selecciona una pestaña para convertir</string>
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_invalid_email">Correo electrónico inválido</string>
+    <string name="error_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="error_passwords_mismatch">Las contraseñas no coinciden</string>
+    <string name="error_invalid_number">Ingresa un número válido</string>
+</resources>

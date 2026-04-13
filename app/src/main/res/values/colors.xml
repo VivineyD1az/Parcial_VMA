@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#F7C5D5</color>
+    <color name="purple_500">#E8A0B4</color>
+    <color name="purple_700">#D4788F</color>
+    <color name="teal_200">#F2AABB</color>
+    <color name="teal_700">#B07080</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="primary">#E8A0B4</color>        <!-- header, tabs, botones -->
+    <color name="primary_dark">#D4788F</color>   <!-- barra de estado -->
+    <color name="accent">#F7C5D5</color>          <!-- indicador tab activo -->
+    <color name="light_gray">#FDF0F4</color>      <!-- fondo general -->
+    <color name="medium_gray">#FFFFFF</color>     <!-- tabs inactivos → blanco -->
+    <color name="dark_text">#5C1F2E</color>       <!-- texto principal → vino oscuro -->
+    <color name="hint_text">#7D3A4A</color>       <!-- textos secundarios → más oscuro -->
+    <color name="error_red">#E53935</color>       <!-- error -->
+    <color name="card_bg">#FFF7F9</color>         <!-- fondo tarjetas -->
+    <color name="success_green">#66BB6A</color>
+    <color name="tab_selected">#FFFFFF</color>    <!-- tab seleccionado → blanco -->
+    <color name="tab_unselected">#FFFFFF</color>  <!-- tab no seleccionado → blanco -->
+</resources>
